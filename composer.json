@@ -1,0 +1,37 @@
+{
+    "name": "urlcv/meeting-name-generator",
+    "description": "Generate meeting titles from sensible calendar text to opaque corporate buzzwords and absurd word-salad. Frontend-only tool at urlcv.com.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["meetings", "calendar", "productivity", "humor", "corporate", "generator"],
+    "homepage": "https://urlcv.com/tools/meeting-name-generator",
+    "authors": [
+        {
+            "name": "URLCV",
+            "homepage": "https://urlcv.com"
+        }
+    ],
+    "require": {
+        "php": "^8.2"
+    },
+    "suggest": {
+        "illuminate/support": "Required for Laravel integration (Blade views)"
+    },
+    "autoload": {
+        "psr-4": {
+            "URLCV\\MeetingNameGenerator\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "URLCV\\MeetingNameGenerator\\Laravel\\MeetingNameGeneratorServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}
